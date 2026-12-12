@@ -8,7 +8,7 @@ spec:
   storage:
     size: 50Gi
   walStorage:
-    size: 30Gi
+    size: 50Gi
   postgresql:
     parameters: {}
   bootstrap:
